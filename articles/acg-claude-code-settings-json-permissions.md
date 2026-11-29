@@ -3,7 +3,7 @@ title: "Claude Code の settings.json と settings.local.json で permissions �
 emoji: "🤖"
 type: "tech"
 topics: ["claudecode", "settingsjson", "settingslocaljson", "permissions"]
-published: false
+published: true
 ---
 
 Claude Code は既定では、ファイルの編集やコマンドの実行のたびに確認を求めます。安全ではありますが、そのままでは作業のテンポが上がりません。かといって全許可にすると、`rm -rf` や `git push --force` のような取り返しのつかない操作まで自動で通ってしまいます。
