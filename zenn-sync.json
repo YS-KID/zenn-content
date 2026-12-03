@@ -1,5 +1,5 @@
 {
-  "last_release": "2026-12-01T01:22:14+00:00",
+  "last_release": "2026-12-03T06:31:37+00:00",
   "published": {
     "acg-claude-code-attribution-trailer": "2026-10-21T21:22:51+00:00",
     "acg-claude-code-auto-memory-disable": "2026-10-23T03:49:03+00:00",
@@ -41,7 +41,9 @@
     "acg-claude-code-vscode-setup": "2026-12-01T01:22:14+00:00",
     "acg-claude-code-webfetch-domain-allow": "2026-11-18T15:17:24+00:00",
     "acg-claude-code-what-is": "2026-10-08T05:02:47+00:00",
+    "acg-claude-code-windows-setup": "2026-12-03T06:31:37+00:00",
     "acg-claude-md-hash-shortcut": "2026-10-20T16:30:30+00:00",
+    "acg-claude-md-how-to-write": "2026-12-03T06:31:37+00:00",
     "acg-claude-md-init-command": "2026-10-30T22:00:42+00:00",
     "acg-claude-md-length-guideline": "2026-10-18T10:33:58+00:00",
     "acg-claude-md-location": "2026-10-13T13:46:05+00:00",
