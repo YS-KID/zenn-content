@@ -3,7 +3,7 @@ title: "Codex クラウド版で GitHub のタスクを任せる手順と、環�
 emoji: "🧭"
 type: "tech"
 topics: ["codex", "github", "pr"]
-published: false
+published: true
 ---
 
 Codex のクラウド版は、手元のマシンではなく OpenAI 側のコンテナでリポジトリをクローンし、タスクを実行して結果を PR として返す仕組みです。「Issue を 3 件まとめて渡して、PR が 3 本返ってくる」ような使い方ができ、ローカルの作業と並行して進められます。
